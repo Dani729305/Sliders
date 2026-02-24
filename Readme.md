@@ -1,4 +1,5 @@
 # 📖 Animated Drink Slider
+https://dani729305.github.io/Sliders/
 
 This project showcases a modern UI concept for displaying beverage products in an engaging and visually appealing way. Each time the user clicks the navigation button, the slider animates to the next drink while changing the theme color of the background and updating the product title to match the drink’s identity.
 
